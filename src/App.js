@@ -1,25 +1,43 @@
-import logo from './logo.svg';
 import './App.css';
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    return (
+        <div className="App">
+            <Subject></Subject>
+            <TOC></TOC>
+            <Content></Content>
+        </div>
+    );
+}
+
+function TOC() {
+    return (
+        <nav>
+            <ul>
+                <li><a href="html">HTML</a></li>
+                <li><a href="CSS">CSS</a></li>
+                <li><a href="JS">JS</a></li>
+            </ul>
+        </nav>
+    )
+}
+
+function Content() {
+    return (
+        <article>
+            <h2>html</h2>
+            html is hyper text markup language
+        </article>
+    )
+}
+
+function Subject() {
+    return (
+        <header>
+            <h1>WEB</h1>
+            hello world!
+        </header>
+    )
 }
 
 export default App;
