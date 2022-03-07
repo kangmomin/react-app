@@ -1,7 +1,10 @@
 /* eslint-disable array-callback-return */
 import React from "react"
+import {useLocation} from "react-router-dom"
 
 function Content() {
+    // const location = useLocation() 
+    // console.log(location)
     return (
         <article>
             <h1>awdas</h1>

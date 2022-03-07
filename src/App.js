@@ -1,4 +1,5 @@
 import './App.css'
+import {useRoutes, Router} from "react-router-dom"
 import Subject from './component/subject';
 import TOC from './component/toc';
 import Content from './component/content';
@@ -13,10 +14,20 @@ function App() {
         ]
     }
 
+    const Routing = () => {
+        const route = useRoutes([
+            {path: "/", element: <TOC data={data}></TOC>}
+        ])
+        
+        return route
+    }
+
     return (
         <div className="App">
+            <Router>
+                <Routing></Routing>
+            </Router>
             <Subject></Subject>
-            <TOC data={data}></TOC>
             <Content></Content>
         </div>
     );
